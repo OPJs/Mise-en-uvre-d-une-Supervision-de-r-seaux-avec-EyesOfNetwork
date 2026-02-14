@@ -1,8 +1,12 @@
 🖥️ Supervision Réseau avec EyesOfNetwork
+
+
+
 📌 Présentation du projet
 
 Ce projet consiste à mettre en œuvre une solution complète de supervision des infrastructures réseaux et systèmes à l’aide de EyesOfNetwork.
 L’objectif est de déployer une plateforme centralisée permettant la surveillance proactive des équipements, serveurs et services critiques afin d’améliorer la disponibilité, la performance et la résilience du système d'information.
+Pour la lecture cliquez sur le document EyeOfNetwork.pdf
 
 🎯 Objectifs du projet
 
